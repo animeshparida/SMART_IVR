@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart IVR System</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header class="header">
+      <img src="logo.png" alt="Smart IVR System Logo" class="logo">
+      <h1>Smart IVR System</h1>
+    </header>
+
+    <!-- Expert Cards -->
+    <div class="cards">
+      <div class="card" data-expert="healthcare">
+        <img src="healthcare.png" alt="Healthcare Icon">
+        <span>Healthcare Expert</span>
+      </div>
+      <div class="card" data-expert="finance">
+        <img src="finance.png" alt="Finance Icon">
+        <span>Finance Expert</span>
+      </div>
+      <div class="card" data-expert="legal">
+        <img src="legal.png" alt="Legal Icon">
+        <span>Legal Expert</span>
+      </div>
+    </div>
+
+    <!-- Question Input Section -->
+    <div id="question-section" class="hidden">
+      <h2 id="selected-expert"></h2>
+      <div class="input-wrapper">
+        <input type="text" id="user-query" placeholder="Type or speak your question...">
+        <button id="mic-btn" title="Speak your question">🎤</button>
+        <button id="submit-btn">Submit</button>
+      </div>
+    </div>
+
+    <!-- Status Message + Loader -->
+    <div id="status">
+      <div id="loader" class="hidden"></div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>© <span id="year"></span> Smart IVR System. All rights reserved.</p>
+    </footer>
+  </div>
+
+  <script src="ivr.js"></script>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
